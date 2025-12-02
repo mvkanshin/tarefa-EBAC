@@ -1,0 +1,70 @@
+/* CSS RESET */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+/* header */
+ h1 {
+    background-color: rgba(189, 181, 181, 0.452);
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 1)   ;
+    text-align: center;
+ }
+/* body */
+
+ .container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 1);
+ }
+
+ input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+ }
+ 
+ input:focus {
+    border-color: #007aff;
+ }
+
+ label {
+    text-align: left;
+    font-size: 25px;
+    display: block;
+    margin-bottom: 5px;
+
+ }
+
+ button {
+    width: 100%;
+    padding: 15px;
+    background-color: #bfa6c27c;
+    font-size: 30px;
+    cursor: pointer;
+ }
+ 
+ button:hover {
+    background-color: #9b6ba07c;
+ }
+
+ p {
+    text-align: left;
+    padding: 10px 12px;
+    margin-top: 15px;
+    font-size: 20px;
+    border-radius: 8px;
+    background-color: #dadfe4;
+ }
